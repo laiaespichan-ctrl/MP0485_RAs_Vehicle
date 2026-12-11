@@ -39,6 +39,7 @@
                   </Group>
                   <Group type="102" attributes="0">
                       <Group type="103" groupAlignment="0" attributes="0">
+                          <Component id="LISTBYBRAND" min="-2" max="-2" attributes="0"/>
                           <Component id="jBtnAdd" min="-2" max="-2" attributes="0"/>
                           <Component id="jBtnShowMotorbikes" min="-2" max="-2" attributes="0"/>
                           <Component id="jBtnShowVehicleByLicenseplate" min="-2" max="-2" attributes="0"/>
@@ -62,7 +63,9 @@
               <Component id="jBtnAdd" min="-2" max="-2" attributes="0"/>
               <EmptySpace max="-2" attributes="0"/>
               <Component id="jBtnShowVehicleByLicenseplate" min="-2" max="-2" attributes="0"/>
-              <EmptySpace pref="35" max="32767" attributes="0"/>
+              <EmptySpace max="-2" attributes="0"/>
+              <Component id="LISTBYBRAND" min="-2" max="-2" attributes="0"/>
+              <EmptySpace max="32767" attributes="0"/>
               <Component id="jBtnDeleteVehicle" min="-2" max="-2" attributes="0"/>
               <EmptySpace max="-2" attributes="0"/>
               <Group type="103" groupAlignment="0" attributes="0">
@@ -145,6 +148,14 @@
       </Properties>
       <Events>
         <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="jBtnExitAndDeleteRegisterActionPerformed"/>
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="LISTBYBRAND">
+      <Properties>
+        <Property name="text" type="java.lang.String" value="LISTVEHICLEBYBRAND"/>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="LISTBYBRANDActionPerformed"/>
       </Events>
     </Component>
   </SubComponents>
